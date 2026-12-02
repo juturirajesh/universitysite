@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" role="img" aria-label="Campus illustration">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe0f5"/><stop offset="1" stop-color="#f6f7fb"/></linearGradient></defs>
+  <rect width="600" height="380" rx="16" fill="url(#sky)"/>
+  <circle cx="500" cy="70" r="34" fill="#f5d27a"/>
+  <rect y="290" width="600" height="90" fill="#7fb069"/>
+  <rect x="170" y="140" width="260" height="150" fill="#0f2a4a"/>
+  <polygon points="160,140 300,70 440,140" fill="#091b31"/>
+  <rect x="280" y="40" width="40" height="60" fill="#0f2a4a"/><polygon points="275,40 300,15 325,40" fill="#e0a526"/>
+  <circle cx="300" cy="115" r="14" fill="#f6f7fb"/>
+  <g fill="#f5d27a"><rect x="195" y="165" width="30" height="40"/><rect x="245" y="165" width="30" height="40"/><rect x="325" y="165" width="30" height="40"/><rect x="375" y="165" width="30" height="40"/>
+  <rect x="195" y="225" width="30" height="40"/><rect x="375" y="225" width="30" height="40"/></g>
+  <rect x="275" y="215" width="50" height="75" fill="#e0a526"/>
+  <rect x="40" y="200" width="110" height="90" fill="#1f4370"/><rect x="450" y="210" width="120" height="80" fill="#1f4370"/>
+  <g fill="#3d7a3a"><circle cx="70" cy="290" r="26"/><circle cx="530" cy="292" r="24"/><circle cx="150" cy="300" r="18"/><circle cx="455" cy="302" r="16"/></g>
+  <path d="M275 380 L300 290 L325 290 L350 380 Z" fill="#e8dcc0"/>
+</svg>

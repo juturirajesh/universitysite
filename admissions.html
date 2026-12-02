@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions | Northbridge University</title>
+    <meta name="description" content="How to apply to Northbridge University, tuition and financial aid.">
+    <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="demo-note">Demo site — Northbridge University is a fictional institution created for R&amp;D.</div>
+    <div class="topbar">
+        <div class="container">
+            <span>📍 1 College Green, Northbridge &middot; ☎ +1 (555) 010-2026</span>
+            <span><a href="#">Students</a><a href="#">Faculty &amp; Staff</a><a href="#">Alumni</a><a href="#">Library</a></span>
+        </div>
+    </div>
+    <header class="site-header">
+        <div class="container">
+            <a class="brand" href="index.html" aria-label="Northbridge University home">
+                <span class="brand-mark">N</span>
+                <span class="brand-name">Northbridge University<small>EST. 1891</small></span>
+            </a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">☰</button>
+            <nav class="main-nav" id="main-nav" aria-label="Main">
+                <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="academics.html">Academics</a></li>
+                <li><a href="admissions.html">Admissions</a></li>
+                <li><a href="campus-life.html">Campus Life</a></li>
+                <li><a href="news.html">News & Events</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a class="btn-apply" href="admissions.html#apply">Apply</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section class="hero page-hero">
+        <div class="container">
+            <div class="breadcrumb"><a href="index.html">Home</a> / Admissions</div>
+            <h1>Admissions</h1>
+            <p>Your application, step by step — from first question to first day.</p>
+        </div>
+    </section>
+    <main id="main">
+        <section>
+            <div class="container grid grid-2">
+                <div>
+                    <h2>How to apply</h2>
+                    <ol class="steps">
+                        <li><strong>Choose your program</strong> — browse <a href="academics.html">Academics</a> and check entry requirements.</li>
+                        <li><strong>Create an applicant account</strong> — start and save your application online.</li>
+                        <li><strong>Upload documents</strong> — transcripts, a personal statement and one recommendation.</li>
+                        <li><strong>Pay the fee or request a waiver</strong> — $50, waived for first-generation students.</li>
+                        <li><strong>Track your status</strong> — decisions are released within 6 weeks.</li>
+                    </ol>
+                </div>
+                <div>
+                    <h2>Key deadlines — Fall 2027</h2>
+                    <table>
+                        <thead><tr><th>Round</th><th>Deadline</th><th>Decision by</th></tr></thead>
+                        <tbody>
+                            <tr><td>Early Action</td><td>Nov 1, 2026</td><td>Dec 15, 2026</td></tr>
+                            <tr><td>Priority</td><td>Jan 15, 2027</td><td>Mar 1, 2027</td></tr>
+                            <tr><td>Regular</td><td>Mar 15, 2027</td><td>Apr 30, 2027</td></tr>
+                            <tr><td>Graduate</td><td>Rolling</td><td>Within 6 weeks</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+        <section class="alt">
+            <div class="container">
+                <div class="section-title"><h2>Tuition &amp; financial aid</h2><p>Estimated annual costs for 2026–27 (full-time).</p></div>
+                <div class="grid grid-3">
+                    <article class="card"><h3>$24,800</h3><p class="meta">Undergraduate tuition</p><p>Flat rate for 12–18 credits per term.</p></article>
+                    <article class="card"><h3>$12,600</h3><p class="meta">Housing &amp; meals</p><p>Double room with the standard meal plan.</p></article>
+                    <article class="card"><h3>82%</h3><p class="meta">Students receive aid</p><p>Average award: $15,200 in grants and scholarships.</p></article>
+                </div>
+            </div>
+        </section>
+        <section id="apply">
+            <div class="container grid grid-2">
+                <div>
+                    <h2>Request information</h2>
+                    <p>Tell us a little about yourself and an admissions counsellor will be in touch. <em>(Demo form — nothing is submitted.)</em></p>
+                    <h3>Frequently asked questions</h3>
+                    <details><summary>Do you require SAT or ACT scores?</summary><p>No. Northbridge is test-optional for all undergraduate programs.</p></details>
+                    <details><summary>Can I transfer credits?</summary><p>Yes. We accept up to 90 credits from accredited institutions.</p></details>
+                    <details><summary>Is there an application fee waiver?</summary><p>Yes, for first-generation students, veterans and anyone with demonstrated need.</p></details>
+                </div>
+                <form class="form" data-validate novalidate>
+                    <div class="form-row"><label for="rfi-first">First name</label><input id="rfi-first" required><div class="error" data-error-for="rfi-first"></div></div>
+                    <div class="form-row"><label for="rfi-last">Last name</label><input id="rfi-last" required><div class="error" data-error-for="rfi-last"></div></div>
+                    <div class="form-row"><label for="rfi-email">Email</label><input id="rfi-email" type="email" required><div class="error" data-error-for="rfi-email"></div></div>
+                    <div class="form-row"><label for="rfi-level">Level of study</label>
+                        <select id="rfi-level" required><option value="">Select…</option><option>Undergraduate</option><option>Graduate</option><option>Doctoral</option><option>Certificate</option></select>
+                        <div class="error" data-error-for="rfi-level"></div></div>
+                    <div class="form-row"><label for="rfi-term">Intended start term</label>
+                        <select id="rfi-term"><option>Fall 2027</option><option>Spring 2028</option><option>Fall 2028</option></select></div>
+                    <button class="btn btn-navy" type="submit">Request information</button>
+                    <div class="form-success" role="status">Thanks! This is a demo, so nothing was sent — but the form works.</div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container grid grid-4">
+            <div>
+                <h4>Northbridge University</h4>
+                <p>1 College Green<br>Northbridge, NB 10101<br>+1 (555) 010-2026<br>info@northbridge.example.edu</p>
+            </div>
+            <div>
+                <h4>Study</h4>
+                <ul>
+                    <li><a href="academics.html">Undergraduate</a></li>
+                    <li><a href="academics.html">Graduate</a></li>
+                    <li><a href="academics.html">Online Learning</a></li>
+                    <li><a href="admissions.html">Tuition &amp; Aid</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="about.html">Our History</a></li>
+                    <li><a href="campus-life.html">Campus Life</a></li>
+                    <li><a href="news.html">News &amp; Events</a></li>
+                    <li><a href="contact.html">Visit Campus</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">YouTube</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            &copy; <span data-year>2026</span> Northbridge University (fictional). Built for demonstration and R&amp;D purposes only.
+        </div>
+    </footer>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
